@@ -1,0 +1,14 @@
+node_modules/
+**/node_modules/
+
+.env
+.env.*
+!.env.example
+
+server/resetAdmin.js
+
+dist/
+dist-ssr/
+
+*.log
+*.local
