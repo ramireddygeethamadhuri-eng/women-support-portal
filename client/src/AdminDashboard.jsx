@@ -22,7 +22,7 @@ function AdminDashboard() {
             setLoading(true);
 
             const response = await fetch(
-                'http://localhost:5000/api/resources'
+                'https://women-support-portal-api.onrender.com/api/resources'
             );
 
             if (!response.ok) {
@@ -67,8 +67,8 @@ function AdminDashboard() {
         e.preventDefault();
 
         const url = editingId
-            ? `http://localhost:5000/api/resources/${editingId}`
-            : 'http://localhost:5000/api/resources';
+            ? `https://women-support-portal-api.onrender.com/api/resources/${editingId}`
+            : 'https://women-support-portal-api.onrender.com/api/resources';
 
         const method = editingId ? 'PUT' : 'POST';
 
@@ -121,7 +121,7 @@ function AdminDashboard() {
 
         try {
             const response = await fetch(
-                `http://localhost:5000/api/resources/${id}`,
+                `https://women-support-portal-api.onrender.com/api/resources/${id}`,
                 {
                     method: 'DELETE',
                     headers: {

@@ -39,7 +39,7 @@ function App() {
       setError('')
 
       const response = await fetch(
-        'http://localhost:5000/api/resources'
+        'https://women-support-portal-api.onrender.com/api/resources'
       )
 
       if (!response.ok) {
